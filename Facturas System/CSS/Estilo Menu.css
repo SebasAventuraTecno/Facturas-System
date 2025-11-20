@@ -1,0 +1,197 @@
+﻿
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+h1, h2 {
+    color: #333;
+    margin: 20px 0;
+}
+
+p {
+    color: #555;
+    font-size: 16px;
+    margin: 10px 0 20px 0;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #262626;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+    ul li {
+        margin: 0;
+    }
+
+        ul li a {
+            display: block;
+            padding: 20px 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            transition: 0.3s ease;
+        }
+
+            ul li a:hover {
+                background: #ffcc00;
+                color: #000;
+            }
+
+
+.imagen-superior img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+    .card-title:hover {
+        color: #ffcc00;
+    }
+
+/* (Clientes y Facturas) */
+.gridview, .gridview1 {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .gridview th, .gridview1 th {
+        background: linear-gradient(90deg, #4CAF50, #45A049);
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .gridview td, .gridview1 td {
+        text-align: center;
+        padding: 12px;
+        border: 1px solid #ddd;
+    }
+
+    .gridview tr:nth-child(even), .gridview1 tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .gridview tr:nth-child(odd), .gridview1 tr:nth-child(odd) {
+        background-color: #e9f2f9;
+    }
+
+    .gridview tr:hover, .gridview1 tr:hover {
+        background-color: #d1e7dd;
+        transform: scale(1.01);
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+
+footer {
+    background: #262626;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+    footer a {
+        color: #ffcc00;
+        text-decoration: none;
+    }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    transition: color 0.3s;
+}
+
+input[type="text"], input[type="number"], select, .aspNetTextBox {
+    width: 300px;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+    input[type="text"]:focus, input[type="number"]:focus, select:focus, .aspNetTextBox:focus {
+        border-color: #ffcc00;
+        box-shadow: 0 0 8px #ffcc00;
+        outline: none;
+    }
+
+/* Botones*/
+button, input[type="submit"], .aspNetButton {
+    background: #ffcc00;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: all 0.3s ease;
+}
+
+    button:hover, input[type="submit"]:hover, .aspNetButton:hover {
+        background: #e6b800;
+        transform: scale(1.1);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
